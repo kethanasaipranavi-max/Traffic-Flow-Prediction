@@ -78,13 +78,6 @@ Hogue, J. (2019). *Metro Interstate Traffic Volume Dataset*. UCI Machine Learnin
 
 https://archive.ics.uci.edu/dataset/492/metro+interstate+traffic+volume
 
-## Project Information
-
-- **Course:** Data Mining and Machine Learning
-- **Course Code:** UDSC-502
-- **Programme:** B.S. Computer Science
-- **Institution:** Sri Sathya Sai Institute of Higher Learning
-
 ---
 
 *This project demonstrates the application of machine learning and ensemble techniques to real-world traffic volume prediction.*
